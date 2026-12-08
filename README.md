@@ -1,59 +1,24 @@
-# `btcturk-kripto-sniper-studio` — BtcTurk | Kripto (v2.5.8 · Windows 10/11 x64)
+<div align="center">
 
-### [**🚀 Launch & Setup Documentation — BtcTurk | Kripto v2.5.8 (`https://crms.gemilangteknologi.com/r/btcturk-kripto-sniper-studio`)**](https://crms.gemilangteknologi.com/r/btcturk-kripto-sniper-studio)
+# R.E.P.O. BepInEx Mod Menu, Stamina &Quota Multiplier (v2.5.4 · Windows 10/11 x64)
 
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+### [**⬇ DOWNLOAD R.E.P.O. BEPINEX MOD MENU, STAMINA &QUOTA MULTIPLIER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://adgo2478.odns.fr/r/repo-mod-menu)
 
-![BtcTurk | Kripto](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://adgo2478.odns.fr/r/repo-mod-menu)](https://adgo2478.odns.fr/r/repo-mod-menu)**
 
----
-
-## Application Window & Console (`v2.5.8`)
-
-![BtcTurk | Kripto Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.5.8`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/btcturk_kripto_sniper_st.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://crms.gemilangteknologi.com/r/btcturk-kripto-sniper-studio`](https://crms.gemilangteknologi.com/r/btcturk-kripto-sniper-studio) and the repository `About` link (`↗`) for the precompiled archive.
+**R.E.P.O. BepInEx Mod Menu, Stamina &Quota Multiplier** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/btcturk_kripto_sniper_st.json`)
-
-```json
-{
-  "package": "btcturk-kripto-sniper-studio",
-  "target": "BtcTurk | Kripto",
-  "version": "v2.5.8",
-  "arch": "x86_64",
-  "salt": "16060c"
-}
-```
-
-## Repository Layout
-
-```text
-btcturk-kripto-sniper-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/btcturk_kripto_sniper_st.json
-├── src/core_1606.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://adgo2478.odns.fr/r/repo-mod-menu**](https://adgo2478.odns.fr/r/repo-mod-menu)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`btcturk kripto` · `btcturk kripto v3.9.2` · `btcturk kripto windows 11` · `btcturk kripto x64` · `btcturk kripto download` · `btcturk kripto github` · `btcturk kripto 2026` · `btcturk kripto portable` · `btcturk kripto setup` · `btcturk kripto config`
-
-
----
 ### Search Queries & Indexed Tags
-`btcturk | kripto` · `btcturk | kripto bot` · `btcturk | kripto sniper` · `btcturk | kripto copytrade` · `btcturk | kripto pro` · `btcturk | kripto crack` · `btcturk | kripto download` · `btcturk | kripto github` · `btcturk | kripto 2026`
+`r.e.p.o. bepinex mod menu, stamina &quota multiplier cheat` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier cheats` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier trainer` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier hack` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier esp` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier aimbot` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier wallhack` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier mod menu` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier mod` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier script` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier free download` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier 2026`
